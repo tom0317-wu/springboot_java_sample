@@ -1,0 +1,68 @@
+# =============================================================
+#  witsClassSample1 .gitignore
+# =============================================================
+
+# --- 本機環境變數（含真實密碼，絕對不可推） ---
+.env
+.env.local
+*.env
+
+# --- Bundled Tomcat（請學員自行下載 11.0.22 後解壓到此資料夾） ---
+apache-tomcat-*/
+
+# --- Eclipse / IDE workspace metadata ---
+system-b-workspace/
+.metadata/
+**/.metadata/
+
+# --- Claude Code 本地 session 資料（個人化、不該推） ---
+.claude/
+
+# --- Maven 產物 ---
+target/
+**/target/
+*.jar
+*.war
+!**/src/**/*.jar
+
+# --- 執行期 log / 暫存 ---
+run.log
+*.log
+logs/
+**/logs/
+
+# --- 教學期跑出來的暫時檔 ---
+*.bak
+*.tmp
+*.swp
+nohup.out
+TomWuProjects*.json
+
+# --- IDE / 編輯器 ---
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.project
+.classpath
+.settings/
+.factorypath
+.apt_generated/
+.springBeans
+.sts4-cache/
+
+# --- OS 雜訊 ---
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# --- 編譯快取 ---
+*.class
+hs_err_pid*
+replay_pid*
+
+# --- Node 暫存（若有用 node 跑測試） ---
+node_modules/
+package-lock.json

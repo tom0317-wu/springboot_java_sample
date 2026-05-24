@@ -1,0 +1,15 @@
+# 統一行尾：repo 內全部存 LF；checkout 時 Windows 自動轉 CRLF
+* text=auto eol=lf
+
+# Windows 限定批次檔保留 CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 二進位檔不做轉換
+*.jar binary
+*.war binary
+*.zip binary
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
